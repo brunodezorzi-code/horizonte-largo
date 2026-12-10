@@ -22,8 +22,13 @@ export function proxy(request: NextRequest) {
   if (host === principal) return NextResponse.next();
 
   const ehWww = host === `www.${principal}`;
+  // Redirecionamento do .vercel.app desligado até o DNS do domínio propagar.
+  // Para religar: REDIRECIONAR_VERCEL_APP = true.
+  const REDIRECIONAR_VERCEL_APP = false;
   const ehVercelProducao =
-    process.env.VERCEL_ENV === "production" && host.endsWith(".vercel.app");
+    REDIRECIONAR_VERCEL_APP &&
+    process.env.VERCEL_ENV === "production" &&
+    host.endsWith(".vercel.app");
 
   if (ehWww || ehVercelProducao) {
     const destino = new URL(
