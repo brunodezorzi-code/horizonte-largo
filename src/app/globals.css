@@ -1,43 +1,35 @@
 @import "tailwindcss";
 
-/* Paleta provisória — será substituída pela identidade visual oficial */
+/* Identidade visual — ver Manual da marca (Fazenda Horizonte Largo) */
 :root {
-  --verde: #1f3a2e;
-  --verde-escuro: #12241c;
-  --dourado: #d9a441;
-  --areia: #f4ede1;
+  --verde-peca: #2f3a14;
+  --verde-folha: #4e5e22;
+  --marrom: #5a2410;
+  --creme: #f4e4be;
+  --kraft: #ead3a8;
+  --dourado: #c9a24b;
 }
 
 @theme inline {
-  --color-verde: var(--verde);
-  --color-verde-escuro: var(--verde-escuro);
+  --color-verde-peca: var(--verde-peca);
+  --color-verde-folha: var(--verde-folha);
+  --color-marrom: var(--marrom);
+  --color-creme: var(--creme);
+  --color-kraft: var(--kraft);
   --color-dourado: var(--dourado);
-  --color-areia: var(--areia);
-  --font-serif: var(--font-fraunces);
-  --font-sans: var(--font-inter);
+  --font-serif: "Lora", Georgia, "Times New Roman", serif;
 }
 
 body {
-  background: var(--verde-escuro);
-  color: var(--areia);
-  font-family: var(--font-inter), system-ui, sans-serif;
+  background: var(--verde-peca);
+  color: var(--creme);
+  font-family: "Lora", Georgia, "Times New Roman", serif;
 }
 
 /* Animações da página "em breve" */
-@keyframes nascer-do-sol {
-  from {
-    transform: translate(-50%, 60%);
-    opacity: 0;
-  }
-  to {
-    transform: translate(-50%, 0);
-    opacity: 1;
-  }
-}
-
 @keyframes surgir {
   from {
-    transform: translateY(16px);
+    transform: translateY(18px);
     opacity: 0;
   }
   to {
@@ -46,32 +38,26 @@ body {
   }
 }
 
-@keyframes abrir-linha {
+@keyframes onda {
   from {
-    transform: scaleX(0);
+    transform: translateX(0);
   }
   to {
-    transform: scaleX(1);
+    transform: translateX(-50%);
   }
-}
-
-.sol {
-  animation: nascer-do-sol 2.4s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .surgir {
-  animation: surgir 1.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+  animation: surgir 1.4s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-.linha-horizonte {
-  transform-origin: center;
-  animation: abrir-linha 1.8s cubic-bezier(0.22, 1, 0.36, 1) 0.4s both;
+.onda-movel {
+  animation: onda 18s linear infinite;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .sol,
   .surgir,
-  .linha-horizonte {
+  .onda-movel {
     animation: none;
   }
 }
