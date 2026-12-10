@@ -31,16 +31,16 @@ export default function EmBreve() {
       <img
         src="/marca/logo-negativo.svg"
         alt="Fazenda Horizonte Largo"
-        width={780}
-        height={505}
-        className="surgir h-auto w-[min(78vw,440px)]"
+        width={748}
+        height={673}
+        className="surgir h-auto w-[min(72vw,380px)]"
       />
 
       <p
         className="surgir mt-10 text-xs font-medium uppercase tracking-[0.35em] text-dourado"
         style={{ animationDelay: "0.5s" }}
       >
-        Noz-pecã · Gado
+        Noz-pecã · Queijo
       </p>
       <p
         className="surgir mt-4 max-w-md text-lg italic text-creme/85"
