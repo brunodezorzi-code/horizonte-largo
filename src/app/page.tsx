@@ -32,7 +32,7 @@ export default function EmBreve() {
         src="/marca/logo-negativo.svg"
         alt="Fazenda Horizonte Largo"
         width={748}
-        height={673}
+        height={660}
         className="surgir h-auto w-[min(72vw,380px)]"
       />
 
