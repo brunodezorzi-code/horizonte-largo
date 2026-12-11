@@ -63,7 +63,12 @@ a { color: inherit; }
 
 /* ---------- abertura: o campo verde, a marca e a onda ---------- */
 .hero { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100svh; padding: 120px var(--margem) calc(var(--onda-h) + 56px); background: var(--verde); color: var(--creme); text-align: center; }
-.hero__marca { width: clamp(150px, 15vw, 230px); }
+.hero__marca { width: clamp(180px, 18vw, 280px); height: auto; overflow: visible; }
+.hero__traco { fill: none; stroke: currentColor; stroke-width: 1.6px; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.js .hero.revela > .hero__marca { opacity: 1; transform: none; }
+.js .hero.revela.is-in > .hero__nome { transition-delay: .9s; }
+.js .hero.revela.is-in > .hero__frase { transition-delay: 1.05s; }
+.js .hero.revela.is-in > .hero__acoes { transition-delay: 1.2s; }
 
 .hero h1 { margin-top: 20px; font-size: clamp(56px, 10vw, 168px); font-weight: 600; line-height: .95; letter-spacing: -.04em; text-wrap: balance; }
 .hero__frase { margin-top: 20px; font-size: clamp(22px, 2vw, 30px); color: var(--kraft); }

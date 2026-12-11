@@ -12,6 +12,38 @@ const solido = () => topo.classList.toggle('is-solido', scrollY > 24);
 addEventListener('scroll', solido, { passive: true });
 solido();
 
+// abertura: a árvore e a vaca riscadas a lápis, uma vez, ao abrir. Cada contorno do logo vira um traço que se desenha
+// (o chão e o tronco primeiro, a copa subindo, a vaca por último); depois o preenchimento entra e o risco some.
+// Sem script, ou num navegador sem animação, o logo já aparece pronto.
+const desenho = document.querySelector('[data-desenho]');
+if (desenho && desenho.animate) {
+  const NS = 'http://www.w3.org/2000/svg';
+  const g = desenho.querySelector('g');
+  const cheios = [...g.querySelectorAll('path')];
+  const traco = document.createElementNS(NS, 'g');
+  traco.setAttribute('class', 'hero__traco');
+  // o logo é preenchido com furos (evenodd); para riscar, cada contorno vira um caminho próprio
+  cheios.forEach(p => p.getAttribute('d').split(/(?=M)/).forEach(d => {
+    const q = document.createElementNS(NS, 'path');
+    q.setAttribute('d', d);
+    traco.append(q);
+  }));
+  g.append(traco);
+  const VACA = 1700; // no desenho do logo, tudo à direita disso é a vaca e o chão dela
+  const DESENHA = 1200; // ms até o último traço começar
+  let fim = 0;
+  [...traco.children].forEach(q => {
+    const len = q.getTotalLength(), b = q.getBBox(), cx = b.x + b.width / 2;
+    const ordem = cx > VACA ? .62 + .38 * (cx - VACA) / 950 : .6 * Math.max(0, 1720 - b.y - b.height) / 1680;
+    const delay = 150 + ordem * DESENHA, duration = Math.min(900, 340 + len / 10);
+    q.style.strokeDasharray = len;
+    q.animate([{ strokeDashoffset: len }, { strokeDashoffset: 0 }], { duration, delay, easing: 'cubic-bezier(.5,0,.3,1)', fill: 'backwards' });
+    fim = Math.max(fim, delay + duration);
+  });
+  cheios.forEach(p => p.animate([{ fillOpacity: 0 }, { fillOpacity: 1 }], { duration: 700, delay: fim - 250, easing: 'ease-out', fill: 'backwards' }));
+  traco.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 600, delay: fim + 100, fill: 'forwards' }).finished.then(() => traco.remove());
+}
+
 // entradas: as partes de cada bloco sobem em cascata quando ele chega na tela
 const blocos = document.querySelectorAll('.hero, .estacoes__texto, .produtos__texto, .ano__topo, .ano__linha, .etapas__lista, .capitulo__texto, .cupom__fala, .cupom__campos, .rodape__colunas');
 blocos.forEach(b => b.classList.add('revela'));
