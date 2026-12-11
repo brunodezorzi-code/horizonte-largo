@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Cores e tipografia — Fazenda Horizonte Largo</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#4e5e22}a:hover{color:#2f3a14}
+</style>
+</helmet>
+<div style="width: 1123px; height: 794px; box-sizing: border-box; padding: 40px 48px; background: #f4e4be; color: #5a2410; font-family: 'Lora', Georgia, serif; display: flex; flex-direction: column; gap: 14px; overflow: hidden">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; font-size: 12px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #4e5e22">
+    <span>Fazenda Horizonte Largo · Proposta de identidade visual</span>
+    <span>02 / 02</span>
+  </div>
+  <h1 style="margin: 0; font-size: 36px; line-height: 1.1; font-weight: 600; color: #5a2410">Cores e tipografia</h1>
+
+  <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px">
+    <sc-for list="{{cores}}" as="c" hint-placeholder-count="6">
+      <div style="border-radius: 14px; overflow: hidden; background: #ffffff; border: 1px solid #ead3a8; display: flex; flex-direction: column">
+        <div style="height: 96px; background: {{c.hex}}"></div>
+        <div style="padding: 12px 16px 14px; display: flex; flex-direction: column; gap: 3px">
+          <div style="font-size: 17px; font-weight: 600; color: #5a2410">{{c.nome}}</div>
+          <div style="font-size: 12px; line-height: 1.45; color: #5a2410">HEX {{c.hex}} · RGB {{c.rgb}} · CMYK {{c.cmyk}}</div>
+          <div style="font-size: 12px; line-height: 1.45; color: #4e5e22; font-style: italic">{{c.uso}}</div>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+
+  <div style="display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; margin-top: 4px">
+    <div style="border-radius: 14px; background: #2f3a14; color: #f4e4be; padding: 20px 28px; display: flex; flex-direction: column; gap: 6px">
+      <div style="font-size: 12px; font-weight: 500; letter-spacing: 0.35em; text-transform: uppercase; color: #c9a24b">Fonte · Lora</div>
+      <div style="font-size: 44px; line-height: 1.05; font-weight: 600">Horizonte Largo</div>
+      <div style="font-size: 14px; font-weight: 500; letter-spacing: 0.35em; text-transform: uppercase">Fazenda · Sem casca · Em metades</div>
+      <div style="font-size: 14px; line-height: 1.5; font-style: italic; color: #f4e4be">Sabor amanteigado. Noz-pecã colhida no nosso pomar.</div>
+    </div>
+    <div style="border-radius: 14px; background: #ffffff; border: 1px solid #ead3a8; padding: 18px 24px; display: flex; flex-direction: column; gap: 8px; font-size: 13px; line-height: 1.5">
+      <div style="font-weight: 600; font-size: 15px">Como usar</div>
+      <div>Verde e creme dominam; o marrom assina; o dourado aparece só em filetes.</div>
+      <div>Lora SemiBold nos títulos, Medium em caixa alta espaçada, Regular no texto.</div>
+      <div style="color: #4e5e22">CMYK aproximado: confirmar com prova de cor na gráfica antes de imprimir.</div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1123,"height":794}}'>
+class Component extends DCLogic {
+renderVals() {
+return {
+cores: [
+{ nome: 'Verde pecã', hex: '#2F3A14', rgb: '47 58 20', cmyk: '19 0 66 77', uso: 'Cor principal: fundos, embalagem verde, rodapé.' },
+{ nome: 'Verde folha', hex: '#4E5E22', rgb: '78 94 34', cmyk: '17 0 64 63', uso: 'Copa da árvore e títulos sobre fundo claro.' },
+{ nome: 'Marrom tronco', hex: '#5A2410', rgb: '90 36 16', cmyk: '0 60 82 65', uso: 'Nome da fazenda, tronco, vaca e textos.' },
+{ nome: 'Creme', hex: '#F4E4BE', rgb: '244 228 190', cmyk: '0 7 22 4', uso: 'Fundo claro; logo e textos sobre o verde.' },
+{ nome: 'Kraft', hex: '#EAD3A8', rgb: '234 211 168', cmyk: '0 10 28 8', uso: 'Papel kraft das embalagens.' },
+{ nome: 'Dourado', hex: '#C9A24B', rgb: '201 162 75', cmyk: '0 19 63 21', uso: 'Só detalhes: filete da onda, linhas finas.' }
+]
+};
+}
+}
+</script>
+</body>
+</html>

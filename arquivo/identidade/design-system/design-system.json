@@ -1,0 +1,198 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-10T20:31:00Z"
+ },
+ "title": "Fazenda Horizonte Largo",
+ "namespace": "HorizonteLargo",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Logos",
+  "Logos PNG"
+ ],
+ "assetGroups": {
+  "Logos": {
+   "name": "Logos",
+   "tile": "l",
+   "order": [
+    "logo-principal.svg",
+    "logo-negativo.svg",
+    "logo-mono-verde.svg",
+    "logo-mono-marrom.svg",
+    "logo-horizontal.svg",
+    "logo-horizontal-negativo.svg",
+    "simbolo.svg",
+    "simbolo-negativo.svg",
+    "simbolo-simplificado.svg",
+    "simbolo-simplificado-negativo.svg",
+    "icone.svg"
+   ],
+   "files": {
+    "logo-principal.svg": {
+     "name": "logo-principal.svg",
+     "blob": "4882eeabfb7f0426ae8df311c2dfd48c",
+     "size": 451337,
+     "type": "image/svg+xml"
+    },
+    "logo-negativo.svg": {
+     "name": "logo-negativo.svg",
+     "blob": "a1b30e1ad2020d67762f06d11e23292b",
+     "size": 113755,
+     "type": "image/svg+xml"
+    },
+    "logo-mono-verde.svg": {
+     "name": "logo-mono-verde.svg",
+     "blob": "77168f6caca9007c5bead8c2a5d3d836",
+     "size": 113755,
+     "type": "image/svg+xml"
+    },
+    "logo-mono-marrom.svg": {
+     "name": "logo-mono-marrom.svg",
+     "blob": "5ade3c73a76988ebc9b5aecdc4b5f4b0",
+     "size": 113755,
+     "type": "image/svg+xml"
+    },
+    "logo-horizontal.svg": {
+     "name": "logo-horizontal.svg",
+     "blob": "0a1e02042132bfc0485b13346b9ff904",
+     "size": 445538,
+     "type": "image/svg+xml"
+    },
+    "logo-horizontal-negativo.svg": {
+     "name": "logo-horizontal-negativo.svg",
+     "blob": "6defb9dae205e30c1c7b9715a6451d45",
+     "size": 107956,
+     "type": "image/svg+xml"
+    },
+    "simbolo.svg": {
+     "name": "simbolo.svg",
+     "blob": "9537546f39eb52eb5d2f7b39cff5deed",
+     "size": 414041,
+     "type": "image/svg+xml"
+    },
+    "simbolo-negativo.svg": {
+     "name": "simbolo-negativo.svg",
+     "blob": "747fbf2ad09c09f7d1ca938696e5fc60",
+     "size": 76459,
+     "type": "image/svg+xml"
+    },
+    "simbolo-simplificado.svg": {
+     "name": "simbolo-simplificado.svg",
+     "blob": "f5dedc00b3cfca219a942762103b5ae3",
+     "size": 42614,
+     "type": "image/svg+xml"
+    },
+    "simbolo-simplificado-negativo.svg": {
+     "name": "simbolo-simplificado-negativo.svg",
+     "blob": "1ced9df4a0acb90862c532f088cac762",
+     "size": 42614,
+     "type": "image/svg+xml"
+    },
+    "icone.svg": {
+     "name": "icone.svg",
+     "blob": "75bef48103a201d545e6bab1c767d0b6",
+     "size": 42670,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Logos PNG": {
+   "name": "Logos PNG",
+   "tile": "m",
+   "order": [
+    "logo-principal.png",
+    "logo-negativo.png",
+    "logo-mono-verde.png",
+    "logo-mono-marrom.png",
+    "logo-horizontal.png",
+    "logo-horizontal-negativo.png",
+    "simbolo.png",
+    "simbolo-negativo.png",
+    "simbolo-simplificado.png",
+    "simbolo-simplificado-negativo.png",
+    "icone.png"
+   ],
+   "files": {
+    "logo-principal.png": {
+     "name": "logo-principal.png",
+     "blob": "3a939c3bb885853ebfece81b7251c1ff",
+     "size": 511504,
+     "type": "image/png"
+    },
+    "logo-negativo.png": {
+     "name": "logo-negativo.png",
+     "blob": "0212e12da63ca21a53587b06e54979d0",
+     "size": 285976,
+     "type": "image/png"
+    },
+    "logo-mono-verde.png": {
+     "name": "logo-mono-verde.png",
+     "blob": "1ed662115fa7041b2123b6a51e8fcef3",
+     "size": 286831,
+     "type": "image/png"
+    },
+    "logo-mono-marrom.png": {
+     "name": "logo-mono-marrom.png",
+     "blob": "fe5043c1bff96d3ab170703f5abfb600",
+     "size": 286016,
+     "type": "image/png"
+    },
+    "logo-horizontal.png": {
+     "name": "logo-horizontal.png",
+     "blob": "c4ec214c39656964f8abd727a83eb42c",
+     "size": 195118,
+     "type": "image/png"
+    },
+    "logo-horizontal-negativo.png": {
+     "name": "logo-horizontal-negativo.png",
+     "blob": "eb2fdfb6bdc01e784bf1ccdf9907c56b",
+     "size": 125420,
+     "type": "image/png"
+    },
+    "simbolo.png": {
+     "name": "simbolo.png",
+     "blob": "37f5437237f2f96590b565702fea0402",
+     "size": 519827,
+     "type": "image/png"
+    },
+    "simbolo-negativo.png": {
+     "name": "simbolo-negativo.png",
+     "blob": "2c939f633ca05c4895681f602413be64",
+     "size": 258103,
+     "type": "image/png"
+    },
+    "simbolo-simplificado.png": {
+     "name": "simbolo-simplificado.png",
+     "blob": "d8d5ad70e5d6203222e5f794ef3f9c9d",
+     "size": 182633,
+     "type": "image/png"
+    },
+    "simbolo-simplificado-negativo.png": {
+     "name": "simbolo-simplificado-negativo.png",
+     "blob": "36a25de53572403905eaec3c300a3d18",
+     "size": 181900,
+     "type": "image/png"
+    },
+    "icone.png": {
+     "name": "icone.png",
+     "blob": "bc9fd54db37006abc8ddf497f06941ff",
+     "size": 204988,
+     "type": "image/png"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Julian Vieira Franzen",
+  "at": "2026-12-10T21:15:00Z",
+  "via": "Claude (chat)",
+  "note": "Volta o risco de chão sob a árvore e a vaca."
+ }
+}
