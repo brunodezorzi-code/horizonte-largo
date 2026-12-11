@@ -9,7 +9,7 @@ Site e sistema de estoque da Fazenda Horizonte Largo — https://horizontelargo.
 
 ## Rotas
 
-- `/` — site público (provisório: página "em breve")
+- `/` — site público: HTML estático em `public/` (`index.html`, `css/`, `js/`, `img/`), servido em `/` por um rewrite em `next.config.ts`
 - `/estoque` — área restrita (login será ativado na próxima etapa)
 
 ## Variáveis de ambiente (Vercel)

@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fazenda Horizonte Largo · Noz-pecã e queijo em Caxias do Sul</title>
+  <meta name="description" content="Noz-pecã colhida no nosso pomar e queijo feito na fazenda, em Caxias do Sul, na serra gaúcha. Em breve, leite das nossas vacas Jersey. Peça pelo WhatsApp.">
+  <meta name="theme-color" content="#2f3a14">
+  <link rel="icon" href="img/icone.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Fazenda Horizonte Largo",
+    "description": "Noz-pecã do próprio pomar e queijo feito na fazenda.",
+    "image": "img/hero-primavera.jpg",
+    "address": { "@type": "PostalAddress", "addressLocality": "Caxias do Sul", "addressRegion": "RS", "addressCountry": "BR" },
+    "hasMap": "https://maps.app.goo.gl/GLfUGa7qXRH9njFy9"
+  }
+  </script>
+</head>
+<body>
+  <header class="topo" data-topo>
+    <a class="topo__marca" href="#inicio" aria-label="Fazenda Horizonte Largo, início">
+      <img src="img/simbolo-creme.png" alt="" width="360" height="250">
+      <span>Horizonte Largo</span>
+    </a>
+    <nav class="topo__nav" aria-label="Principal">
+      <a href="#historia">Nossa história</a>
+      <a href="#produtos">Produtos</a>
+      <a href="#pomar">O pomar</a>
+    </nav>
+    <a class="botao botao--claro botao--pequeno" href="#comprar">Onde comprar</a>
+  </header>
+
+  <main>
+    <!-- Abertura: o campo verde com a marca grande no centro (como a página "em breve" da fazenda) e a onda com filete dourado. -->
+    <section class="hero" id="inicio">
+      <img class="hero__marca" src="img/simbolo-creme.png" alt="" width="360" height="250">
+      <h1 class="hero__nome">Horizonte Largo</h1>
+      <p class="hero__frase">Uma história de amor à terra</p>
+      <div class="hero__acoes">
+        <a class="botao botao--claro" href="#historia">Conheça nossa história</a>
+        <a class="link-claro" href="#comprar">Onde comprar</a>
+      </div>
+      <svg class="onda" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path class="onda__campo" d="M0 0 H1440 V56 C1200 114 960 114 720 66 C480 18 240 18 0 78 Z" /><path class="onda__fio" d="M0 78 C240 18 480 18 720 66 C960 114 1200 114 1440 56" /></svg>
+    </section>
+
+    <!-- Conheça nossa história: o pomar de ponta a ponta abre a aba; depois, os três capítulos com o texto da família -->
+    <section class="estacoes" id="historia" aria-labelledby="historia-titulo">
+      <div class="estacoes__fotos">
+        <img class="is-ativa" src="img/hero-primavera.jpg" alt="O pomar de nogueiras-pecã da fazenda no fim da tarde, com o capim alto, flores roxas e araucárias ao fundo" width="1536" height="1024">
+      </div>
+      <div class="estacoes__texto">
+        <h2 id="historia-titulo">Conheça nossa história</h2>
+        <p>Três gerações da família Benato cuidando da mesma terra, na serra de Caxias do Sul.</p>
+      </div>
+      <p class="estacoes__legenda">O pomar no fim da tarde</p>
+    </section>
+
+    <section class="historia" aria-label="Nossa história em três capítulos">
+      <article class="capitulo">
+        <img class="capitulo__foto" src="img/historia-queijaria.jpg" alt="Queijos artesanais da fazenda maturando em prateleiras de madeira" width="1024" height="1536" loading="lazy">
+        <div class="capitulo__texto">
+          <h3 class="capitulo__marco">Década de 1970</h3>
+          <p>Desde a década de 1970 a família Benato produz queijos artesanais e cria gado na Fazenda Horizonte Largo.</p>
+        </div>
+      </article>
+      <article class="capitulo capitulo--inverso">
+        <img class="capitulo__foto" src="img/historia-mudas.jpg" alt="Fileiras de nogueiras-pecã jovens no pomar da fazenda" width="1536" height="1024" loading="lazy">
+        <div class="capitulo__texto">
+          <h3 class="capitulo__marco">2017</h3>
+          <p>Em 2017 foram plantadas as primeiras mudas de Nogueiras-Pecã, das variedades Barton, Jackson, Shawnee, Stuart e Melhorada.</p>
+        </div>
+      </article>
+      <article class="capitulo">
+        <img class="capitulo__foto" src="img/historia-mata.jpg" alt="Mata nativa preservada com araucárias na fazenda" width="1024" height="1536" loading="lazy">
+        <div class="capitulo__texto">
+          <h3 class="capitulo__marco">Mais de 50% preservado</h3>
+          <p>Nossa filosofia busca produtos de qualidade, manejo sustentável e visão de longo prazo, conciliando a preservação da natureza e a exploração consciente dos seus recursos.</p>
+          <p>Na Fazenda Horizonte Largo, mais de 50% das áreas são mantidas preservadas. Tem sido assim já nas três gerações que cuidaram desta Fazenda e pretendemos manter assim para as próximas que virão.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- Produtos: metade da tela é a foto do produto escolhido -->
+    <section class="produtos" id="produtos" aria-labelledby="produtos-titulo" data-ativo="noz">
+      <div class="produtos__foto">
+        <img class="is-ativa" data-objeto="noz" src="img/produto-noz-peca.jpg" alt="Metades de noz-pecã numa tigela de madeira sobre papel kraft" width="1024" height="1536" loading="lazy">
+        <img data-objeto="pacote" src="img/produto-pacote.jpg" alt="Pacote kraft de 500 gramas com noz-pecã em metades" width="1024" height="1536" loading="lazy">
+        <img data-objeto="queijo" src="img/produto-queijo.jpg" alt="Queijo colonial da fazenda com uma fatia cortada, sobre tábua de madeira" width="1024" height="1536" loading="lazy">
+        <img data-objeto="leite" src="img/produto-leite.jpg" alt="Garrafa de leite fresco num moirão da cerca, com as vacas Jersey ao fundo" width="1024" height="1536" loading="lazy">
+      </div>
+      <div class="produtos__texto">
+        <h2 id="produtos-titulo">O que sai daqui</h2>
+        <div class="produtos__lista" role="tablist" aria-labelledby="produtos-titulo">
+          <button role="tab" aria-selected="true" data-item="noz" data-fato="Metades inteiras, sem casca, escolhidas à mão. Também no pote de 70 g, bom para presente.">Noz-pecã em metades</button>
+          <button role="tab" aria-selected="false" data-item="pacote" data-fato="Pacote stand-up de 500 g, kraft ou verde, com a janela em onda.">Pacote de 500 g</button>
+          <button role="tab" aria-selected="false" data-item="queijo" data-fato="Feito na fazenda. Os tipos e pesos da semana vão pelo WhatsApp.">Queijo da fazenda</button>
+          <button role="tab" aria-selected="false" data-item="leite" data-fato="Em breve, das vacas Jersey que já pastam entre as nogueiras.">Leite, em breve</button>
+        </div>
+        <p class="produtos__fato" data-fato>Metades inteiras, sem casca, escolhidas à mão. Também no pote de 70 g, bom para presente.</p>
+        <a class="botao" href="#comprar">Onde comprar</a>
+      </div>
+    </section>
+
+    <section class="ano" id="pomar" aria-labelledby="ano-titulo" data-ano>
+      <!-- O ano no pomar: a foto de fundo é a fase escolhida; a linha embaixo é o ano, de setembro a agosto. -->
+      <div class="ano__fotos">
+        <img data-fase="florada" src="img/hero-florada.jpg" alt="O pomar na florada, com as nogueiras-pecã cheias de flor e névoa no amanhecer" width="1536" height="1024">
+        <img data-fase="crescendo" src="img/ano-verao.jpg" alt="Galho de nogueira-pecã com as nozes verdes ainda no pé, no verão" width="1536" height="1024">
+        <img data-fase="colheita" src="img/etapa-colheita.jpg" alt="Nozes-pecã maduras caídas no capim, ao lado de uma caixa de madeira" width="1024" height="1536">
+        <img data-fase="descanso" src="img/hero-inverno.jpg" alt="O pomar no inverno, nogueiras sem folhas e araucárias no horizonte" width="1536" height="1024">
+      </div>
+      <div class="ano__topo">
+        <h2 id="ano-titulo">O ano no pomar</h2>
+        <p class="ano__texto" aria-live="polite" data-texto>Noz-pecã tem estação. Escolha uma fase para ver o pomar naquela época.</p>
+      </div>
+      <div class="ano__linha">
+        <div class="ano__trilho" aria-hidden="true">
+          <span class="ano__hoje" data-hoje></span>
+          <span class="ano__seg" data-fase="florada" style="grid-column: 1 / span 3"></span>
+          <span class="ano__seg" data-fase="crescendo" style="grid-column: 4 / span 4"></span>
+          <span class="ano__seg" data-fase="colheita" style="grid-column: 8 / span 3"></span>
+          <span class="ano__seg" data-fase="descanso" style="grid-column: 11 / span 2"></span>
+        </div>
+        <div class="ano__fases" role="tablist" aria-labelledby="ano-titulo">
+          <button role="tab" aria-selected="false" data-fase="florada" data-meses="9,10,11" data-texto="As nogueiras soltam os cachos de flor e o pomar fica verde-claro. É quando se desenha a safra do ano." style="grid-column: 1 / span 3"><span class="ano__nome">Florada</span><span class="ano__quando">set · out · nov</span></button>
+          <button role="tab" aria-selected="false" data-fase="crescendo" data-meses="12,1,2,3" data-texto="No calor do verão da serra, as nozes engordam dentro da casca verde, ainda presas nos galhos." style="grid-column: 4 / span 4"><span class="ano__nome">Nozes crescendo</span><span class="ano__quando">dez · jan · fev · mar</span></button>
+          <button role="tab" aria-selected="false" data-fase="colheita" data-meses="4,5,6" data-texto="No outono as cascas se abrem e as nozes caem maduras. Recolhemos tudo no pomar, à mão." style="grid-column: 8 / span 3"><span class="ano__nome">Colheita</span><span class="ano__quando">abr · mai · jun</span></button>
+          <button role="tab" aria-selected="false" data-fase="descanso" data-meses="7,8" data-texto="No inverno as nogueiras perdem as folhas e descansam. As araucárias seguram o verde da paisagem." style="grid-column: 11 / span 2"><span class="ano__nome">Descanso</span><span class="ano__quando">jul · ago</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Do pé ao pacote: três painéis altos, colados, de ponta a ponta -->
+    <section class="etapas" aria-labelledby="etapas-titulo">
+      <h2 class="etapas__titulo" id="etapas-titulo">Do pé ao pacote</h2>
+      <ol class="etapas__lista">
+        <li class="etapa">
+          <img src="img/etapa-colheita.jpg" alt="Nozes-pecã caídas no capim do pomar, ao lado de uma caixa de madeira" width="1024" height="1536" loading="lazy">
+          <div class="etapa__texto"><h3>Colhida no pé</h3><p>No outono as nozes caem maduras e são recolhidas no pomar.</p></div>
+        </li>
+        <li class="etapa">
+          <img src="img/etapa-escolha.jpg" alt="Mãos escolhendo nozes-pecã com casca sobre papel kraft" width="1024" height="1536" loading="lazy">
+          <div class="etapa__texto"><h3>Escolhida com casca</h3><p>Secam ao ar e passam por uma escolha à mão, uma a uma.</p></div>
+        </li>
+        <li class="etapa">
+          <img src="img/etapa-metades.jpg" alt="Nozes-pecã quebradas mostrando as metades inteiras" width="1024" height="1536" loading="lazy">
+          <div class="etapa__texto"><h3>Aberta em metades</h3><p>As metades inteiras vão para o pacote de 500 g e para o pote.</p></div>
+        </li>
+      </ol>
+    </section>
+
+
+    <section class="pedido" id="comprar" aria-labelledby="comprar-titulo">
+      <form class="cupom" data-pedido>
+        <div class="cupom__fala">
+          <h2 id="comprar-titulo">Onde comprar nossos produtos</h2>
+          <p>Fale com a gente para comprar a noz-pecã e os queijos da fazenda.</p>
+          <ul class="contatos">
+            <li><span>Telefone e WhatsApp · Lucas de Zorzi Benato</span><a href="tel:+5554991593246">(54) 99159-3246</a></li>
+            <!-- e-mail: entra aqui quando a fazenda tiver um -->
+            <li><span>Fazenda</span><a href="https://maps.app.goo.gl/GLfUGa7qXRH9njFy9" target="_blank" rel="noopener">Caxias do Sul, RS · como chegar</a></li>
+          </ul>
+        </div>
+        <div class="cupom__campos">
+          <p class="cupom__dica">Ou monte seu pedido e mande pelo WhatsApp:</p>
+          <label><span class="sr">Seu nome</span><input name="nome" autocomplete="name" placeholder="Seu nome" required></label>
+          <label><span class="sr">Produto</span>
+            <select name="produto" required>
+              <option value="">O que você quer?</option>
+              <option>Noz-pecã, pacote 500 g</option>
+              <option>Noz-pecã, pote 70 g</option>
+              <option>Queijo da fazenda</option>
+              <option>Avisar quando tiver leite</option>
+            </select>
+          </label>
+          <label><span class="sr">Quantidade</span><input name="quantidade" type="number" min="1" max="99" value="1" inputmode="numeric" placeholder="Quantidade"></label>
+          <label><span class="sr">Cidade</span><input name="cidade" autocomplete="address-level2" placeholder="Sua cidade"></label>
+          <button class="cupom__enviar" type="submit">Mandar pelo WhatsApp</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <svg class="onda onda--rodape" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true"><path class="onda__campo" d="M0 78 C240 18 480 18 720 66 C960 114 1200 114 1440 56 L1440 0 L0 0 Z" /><path class="onda__fio" d="M0 78 C240 18 480 18 720 66 C960 114 1200 114 1440 56" /></svg>
+    <img class="rodape__marca" src="img/marca-creme.png" alt="Fazenda Horizonte Largo" width="404" height="362" loading="lazy">
+    <div class="rodape__colunas">
+      <div>
+        <h2>Fazenda Horizonte Largo</h2>
+        <p>Caxias do Sul, RS · serra gaúcha</p>
+        <p><a href="tel:+5554991593246">(54) 99159-3246</a></p>
+        <p><a href="https://maps.app.goo.gl/GLfUGa7qXRH9njFy9" target="_blank" rel="noopener">Como chegar</a></p>
+      </div>
+      <nav aria-label="Rodapé">
+        <a href="#historia">Nossa história</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#pomar">O ano no pomar</a>
+        <a href="#comprar">Onde comprar</a>
+      </nav>
+      <p class="credits">Fotos e imagens: Fazenda Horizonte Largo.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/site.js"></script>
+</body>
+</html>
