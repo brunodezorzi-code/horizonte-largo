@@ -1,6 +1,6 @@
 <!-- Hero: o nome no céu da foto. A foto é mais alta que a tela: rolando, o texto sobe mais rápido que ela, a foto
      mostra o pomar e então cresce enquanto o semicírculo sobe por cima (motion/hero.js).
-     As abas trocam a foto do dia pela da noite; os pinos abrem um cartão que segue o cursor. -->
+     As abas trocam a estação do ano; os pinos abrem um cartão que segue o cursor. -->
 <section class="hero t-foto" id="topo" aria-labelledby="hero-titulo">
   <div class="hero__marca" data-fundo="foto"></div>
   <div class="hero__area" data-hero>
@@ -16,13 +16,18 @@
         <div class="hero__folga"></div>
         <div class="grade">
           <div class="hero__frase h5">
-            <div class="hero__abas" data-revela="ctn" role="tablist" aria-label="Ver o pomar na primavera ou no inverno">
-              <button class="hero__aba nav-item is-ativa" type="button" role="tab" aria-selected="true" data-aba="dia" data-nav-item>
-                <span class="nav-item__rotulo"><span class="nav-item__txt l2">Primavera</span><span class="nav-item__txt nav-item__txt--2 l2" aria-hidden="true">Primavera</span></span>
+            <div class="hero__abas" data-revela="ctn" role="tablist" aria-label="Ver o pomar em cada estação do ano">
+              <button class="hero__aba nav-item is-ativa" type="button" role="tab" aria-selected="true" data-aba="verao" data-nav-item>
+                <span class="nav-item__rotulo"><span class="nav-item__txt l2">Verão</span><span class="nav-item__txt nav-item__txt--2 l2" aria-hidden="true">Verão</span></span>
               </button>
-              <span class="hero__divisor is-dia" data-divisor></span>
-              <button class="hero__aba nav-item" type="button" role="tab" aria-selected="false" data-aba="noite" data-nav-item>
+              <button class="hero__aba nav-item" type="button" role="tab" aria-selected="false" data-aba="outono" data-nav-item>
+                <span class="nav-item__rotulo"><span class="nav-item__txt l2">Outono</span><span class="nav-item__txt nav-item__txt--2 l2" aria-hidden="true">Outono</span></span>
+              </button>
+              <button class="hero__aba nav-item" type="button" role="tab" aria-selected="false" data-aba="inverno" data-nav-item>
                 <span class="nav-item__rotulo"><span class="nav-item__txt l2">Inverno</span><span class="nav-item__txt nav-item__txt--2 l2" aria-hidden="true">Inverno</span></span>
+              </button>
+              <button class="hero__aba nav-item" type="button" role="tab" aria-selected="false" data-aba="primavera" data-nav-item>
+                <span class="nav-item__rotulo"><span class="nav-item__txt l2">Primavera</span><span class="nav-item__txt nav-item__txt--2 l2" aria-hidden="true">Primavera</span></span>
               </button>
             </div>
           </div>
@@ -31,10 +36,14 @@
 
       <div class="hero__fundo" data-hero-fundo>
         <div class="hero__imagem" data-hero-imagem>
-          <img decoding="async" class="hero__foto" src="/img/primavera-1920.webp" srcset="/img/primavera-960.webp 960w, /img/primavera-1920.webp 1920w" sizes="(max-width: 991px) 325vw, 100vw" width="1920" height="1280" fetchpriority="high"
-            alt="O pomar de nogueiras-pecã na primavera, com o capim alto e as araucárias ao fundo">
-          <img class="hero__foto hero__foto--noite" src="/img/inverno-1920.webp" srcset="/img/inverno-960.webp 960w, /img/inverno-1920.webp 1920w" sizes="(max-width: 991px) 325vw, 100vw" width="1920" height="1280" decoding="async" data-foto-noite
-            alt="O pomar no inverno, com as nogueiras sem folhas e as araucárias no horizonte">
+          <img class="hero__foto" data-foto="verao" src="/img/pomar-verao-1920.webp" srcset="/img/pomar-verao-960.webp 960w, /img/pomar-verao-1920.webp 1920w" sizes="(max-width: 991px) 325vw, 100vw" width="1920" height="1280" decoding="async" fetchpriority="high"
+            alt="O pomar no verão, com as nogueiras-pecã cheias de folhas e o capim alto">
+          <img class="hero__foto hero__foto--troca" data-foto="outono" src="/img/pomar-outono-1920.webp" srcset="/img/pomar-outono-960.webp 960w, /img/pomar-outono-1920.webp 1920w" sizes="(max-width: 991px) 325vw, 100vw" width="1920" height="1280" decoding="async" fetchpriority="low"
+            alt="O pomar no outono, com as folhas das nogueiras amareladas">
+          <img class="hero__foto hero__foto--troca" data-foto="inverno" src="/img/pomar-inverno-1920.webp" srcset="/img/pomar-inverno-960.webp 960w, /img/pomar-inverno-1920.webp 1920w" sizes="(max-width: 991px) 325vw, 100vw" width="1920" height="1280" decoding="async" fetchpriority="low"
+            alt="O pomar no inverno, com as nogueiras sem folhas e geada no capim">
+          <img class="hero__foto hero__foto--troca" data-foto="primavera" src="/img/pomar-primavera-1920.webp" srcset="/img/pomar-primavera-960.webp 960w, /img/pomar-primavera-1920.webp 1920w" sizes="(max-width: 991px) 325vw, 100vw" width="1920" height="1280" decoding="async" fetchpriority="low"
+            alt="O pomar na primavera, com as folhas novas brotando">
           <span class="hero__veu hero__veu--topo"></span>
           <span class="hero__veu hero__veu--pe"></span>
         </div>

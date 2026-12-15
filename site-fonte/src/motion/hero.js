@@ -1,7 +1,7 @@
 // Hero preso à rolagem (uma timeline com scrub, de ponta a ponta da área):
 //   0 → 0,58 o texto sobe mais rápido que a foto (1,22x a altura dela), a foto sobe até o pé encostar no pé da tela;
 //   0,36 → 1 a foto cresce até 1,9x pela beira da piscina (74% da altura), acelerando, enquanto o semicírculo sobe.
-// No celular, só o crescimento. As abas trocam a foto do dia pela da noite; os pinos pulsam sem parar.
+// No celular, só o crescimento. As abas trocam a estação do ano; os pinos pulsam sem parar.
 import { gsap, DUR, desktop } from './ease.js';
 
 export function hero() {
@@ -34,22 +34,21 @@ export function hero() {
 
 function abas(area) {
   const botoes = [...area.querySelectorAll('[data-aba]')];
-  const noite = area.querySelector('[data-foto-noite]');
-  const divisor = area.querySelector('[data-divisor]');
-  let atual = 'dia';
-  botoes.forEach((b) => b.addEventListener('click', () => {
-    const qual = b.dataset.aba;
-    if (qual === atual) return;
-    atual = qual;
+  const fotos = botoes.map((b) => area.querySelector(`[data-foto="${b.dataset.aba}"]`));
+  let atual = 0;
+  botoes.forEach((b, i) => b.addEventListener('click', () => {
+    if (i === atual) return;
+    const antes = atual;
+    atual = i;
     botoes.forEach((x) => {
-      const on = x === b;
-      x.classList.toggle('is-ativa', on);
-      x.setAttribute('aria-selected', on);
+      x.classList.toggle('is-ativa', x === b);
+      x.setAttribute('aria-selected', x === b);
     });
-    divisor.classList.toggle('is-dia', qual === 'dia');
-    divisor.classList.toggle('is-noite', qual === 'noite');
-    gsap.set(noite, { visibility: 'visible' });
-    gsap.to(noite, { opacity: qual === 'noite' ? 1 : 0, duration: DUR.m, ease: 's-io', overwrite: true });
+    // as fotos ficam empilhadas na ordem dos botões: a de cima das duas aparece ou some, a de baixo fica inteira
+    gsap.killTweensOf(fotos);
+    fotos.forEach((f, n) => n && gsap.set(f, { autoAlpha: n === antes || (n === i && i < antes) ? 1 : 0 }));
+    if (i > antes) gsap.to(fotos[i], { autoAlpha: 1, duration: DUR.m, ease: 's-io', onComplete: () => antes && gsap.set(fotos[antes], { autoAlpha: 0 }) });
+    else gsap.to(fotos[antes], { autoAlpha: 0, duration: DUR.m, ease: 's-io' });
   }));
 }
 

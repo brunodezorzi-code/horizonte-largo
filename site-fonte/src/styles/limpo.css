@@ -132,7 +132,7 @@ html::-webkit-scrollbar-thumb { background: rgb(var(--tinta-rgb) / 0.35); }
   }
   .produtos__lista::-webkit-scrollbar { display: none; }
   .produto { scroll-snap-align: start; }
-  /* primavera e inverno descem para o pé da tela: no alto, caíam em cima da árvore */
+  /* as estações descem para o pé da tela: no alto, caíam em cima da árvore */
   .hero__folga + .grade + .hero__folga { flex: 1; height: auto; }
   .hero__texto { padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
   .hero__veu--topo { height: 62%; }
