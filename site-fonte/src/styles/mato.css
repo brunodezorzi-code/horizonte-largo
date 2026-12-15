@@ -1,0 +1,21 @@
+/* O Mato das Velhas: página só de leitura, sem JS */
+.mato { background: var(--claro); color: var(--tinta); }
+.mato__capa { position: relative; display: flex; align-items: flex-end; justify-content: center; min-height: 78svh; padding: calc(160 * var(--u)) var(--m) calc(72 * var(--u)); background: var(--escuro); color: var(--fg); }
+.mato__capa img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.mato__capa::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgb(10 16 8 / 0.45), rgb(10 16 8 / 0.2) 45%, rgb(10 16 8 / 0.72)); }
+.mato__capa h1 { position: relative; z-index: 1; text-align: center; text-wrap: balance; }
+.mato .selo { position: absolute; }
+.mato__volta { position: absolute; z-index: 1200; right: var(--m); top: calc(44 * var(--u)); padding-block: 11px; color: var(--branco); font-size: 17px; }
+.mato__volta:hover { text-decoration: underline; text-underline-offset: 4px; }
+.mato__texto { max-width: 38rem; margin-inline: auto; padding: calc(110 * var(--u)) var(--m) calc(130 * var(--u)); box-sizing: content-box; }
+.mato__texto .p1 { font-size: 19px; line-height: 1.7; }
+.mato__texto .p1 + .p1 { margin-top: 1.4em; }
+.mato__fim { margin-block: calc(80 * var(--u)) calc(64 * var(--u)); text-wrap: balance; }
+.mato__texto .h4 { line-height: 1.25; }
+@media (max-width: 991px) {
+  .mato__volta { top: calc(36 * var(--u)); }
+  .mato__texto { box-sizing: border-box; padding-block: 56px 80px; }
+  .mato__texto .p1 { font-size: 18px; }
+  .mato__fim { margin-block: 48px 40px; }
+}
+@media (min-width: 992px) { #mata { scroll-margin-top: calc(0.08 * var(--vh)); } } /* a volta da história para na foto inteira */

@@ -72,7 +72,7 @@ html::-webkit-scrollbar-thumb { background: rgb(var(--tinta-rgb) / 0.35); }
 .hero .circulo, .fecho .circulo { width: auto; min-width: 0; aspect-ratio: auto; padding: 17px 34px; border-radius: 999px; background: var(--claro); color: var(--tinta); }
 .hero .circulo .l1, .fecho .circulo .l1 { color: var(--tinta); font-size: 17px; white-space: nowrap; }
 .hero .circulo__anel, .fecho .circulo__anel, .fecho__veu--topo { display: none; }
-.hero__folga:first-child { height: calc(72 * var(--u)); }
+.hero__folga:first-child { height: calc(124 * var(--u)); } /* o nome fica abaixo do menu, que tem quatro itens */
 .arq__frase .h5 { line-height: 1.4; }
 @media (max-width: 991px) { .hero__folga:first-child { height: calc(112 * var(--u)); } }
 @media (max-width: 991px) {

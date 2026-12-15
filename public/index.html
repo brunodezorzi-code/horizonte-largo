@@ -28,8 +28,8 @@
   </script>
   <style>body{margin:0}.abertura{display:none}.abertura-on .abertura{z-index:2000;display:block;position:fixed;inset:0}.abertura-on body{overflow:hidden}html:not(.assentou) *,html:not(.assentou) :before,html:not(.assentou) :after{transition:none!important}</style>
   <link rel="preload" as="image" imagesrcset="/img/primavera-960.webp 960w, /img/primavera-1920.webp 1920w" imagesizes="(max-width: 991px) 325vw, 100vw" fetchpriority="high">
-  <script type="module" crossorigin src="/assets/index-BdF4Gt0S.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-D2JK7XZM.css">
+  <script type="module" crossorigin src="/assets/index-DGDCpwGG.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/site-BYidhtB3.css">
 </head>
 <body>
   <!-- Abertura: a árvore e a vaca se desenham a lápis (motion/desenho.js), o nome entra e a linha desce com a carga;
@@ -67,6 +67,7 @@
   <symbol id="mais" viewBox="0 0 16 16"><path d="M8 1.5v13M1.5 8h13" fill="none" stroke="currentColor" stroke-width="1.1"/></symbol>
 </svg>
 
+
 <!-- topo fixo: cada peça troca de cor conforme a seção que passa atrás dela (motion/tema.js) -->
 <a class="selo t-foto" href="#topo" data-tema-peca aria-label="Fazenda Horizonte Largo, voltar ao início">
   <span class="selo__simbolo simbolo"><svg><use href="#simbolo"/></svg></span>
@@ -75,6 +76,9 @@
 <nav class="menu t-foto" data-tema-peca aria-label="Principal">
   <a class="nav-item menu__item" href="#historia" data-nav-item>
     <span class="nav-item__rotulo"><span class="nav-item__txt l2">História</span><span class="nav-item__txt nav-item__txt--2 l2" aria-hidden="true">História</span></span>
+  </a>
+  <a class="nav-item menu__item" href="/mato-das-velhas" data-nav-item>
+    <span class="nav-item__rotulo"><span class="nav-item__txt l2">Mato das Velhas</span><span class="nav-item__txt nav-item__txt--2 l2" aria-hidden="true">Mato das Velhas</span></span>
   </a>
   <a class="nav-item menu__item" href="#produtos" data-nav-item>
     <span class="nav-item__rotulo"><span class="nav-item__txt l2">Produtos</span><span class="nav-item__txt nav-item__txt--2 l2" aria-hidden="true">Produtos</span></span>
@@ -95,6 +99,7 @@
     <p class="menu-cel__titulo h1" data-parte="h">A fazenda</p>
     <ul class="menu-cel__lista">
       <li data-parte="ctn"><a class="h5" href="#historia" data-fecha-menu>Nossa história</a></li>
+      <li data-parte="ctn"><a class="h5" href="/mato-das-velhas">Mato das Velhas</a></li>
       <li data-parte="ctn"><a class="h5" href="#produtos" data-fecha-menu>Produtos</a></li>
       <li data-parte="ctn"><a class="h5" href="#visita" data-abre-modal="visita" data-fecha-menu>Onde comprar</a></li>
       <li data-parte="ctn"><a class="h5" href="#contato" data-fecha-menu>Contato</a></li>
@@ -244,6 +249,10 @@
           <div class="arq__pe grade">
             <div class="arq__citacao">
               <div class="arq__frase"><p class="h5" data-parte="p">Mais de 50% das áreas são mantidas preservadas. Tem sido assim já nas três gerações que cuidaram desta Fazenda.</p></div>
+              <div data-parte="ctn"><a class="pilula" href="/mato-das-velhas" data-nav-item>
+        <span class="pilula__fundo"></span>
+        <span class="nav-item__rotulo"><span class="nav-item__txt l1">A história do Mato das Velhas</span><span class="nav-item__txt nav-item__txt--2 l1" aria-hidden="true">A história do Mato das Velhas</span></span>
+      </a></div>
             </div>
           </div>
         </div>
@@ -255,7 +264,7 @@
     </div>
   </div>
   <div class="arq__marca arq__marca--janelas" data-fundo="claro" aria-hidden="true"></div>
-  <div class="arq__marca arq__marca--foto" data-fundo="foto" aria-hidden="true"></div>
+  <div class="arq__marca arq__marca--foto" id="mata" data-fundo="foto" aria-hidden="true"></div>
 </section>
 
     <!-- Fecho: a foto do solário com o convite; quando o rodapé sobe, a foto se recolhe numa moldura (22% de cada lado,
