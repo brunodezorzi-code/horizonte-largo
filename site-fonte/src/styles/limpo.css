@@ -136,7 +136,7 @@ html::-webkit-scrollbar-thumb { background: rgb(var(--tinta-rgb) / 0.35); }
   .hero__folga + .grade + .hero__folga { flex: 1; height: auto; }
   .hero__texto { padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
   .hero__veu--topo { height: 62%; }
-  .hero__veu--pe { height: 55%; background: linear-gradient(rgb(0 0 0 / 0), rgb(0 0 0 / 0.62) 55%); }
+  .hero__veu--pe { height: 55%; background: linear-gradient(rgb(0 0 0 / 0), rgb(0 0 0 / 0.3) 50%, rgb(0 0 0 / 0.54) 80%); }
 }
 
 /* abertura: o desenho a lápis, grande, com o nome embaixo */
