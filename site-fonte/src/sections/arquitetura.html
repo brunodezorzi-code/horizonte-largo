@@ -1,0 +1,28 @@
+<!-- Arquitetura (computador): duas janelas recortadas no linho, em alturas diferentes, sobem, se alinham e se fundem
+     numa só; a moldura inteira cresce 1,9x até a foto tomar a tela e o nome ocupar a largura. No celular, a foto
+     com o texto, sem as janelas. -->
+<section class="arq t-foto" data-cena aria-labelledby="arq-titulo">
+  <div class="arq__area" data-arq>
+    <div class="arq__tela">
+      <div class="arq__palco" data-arq-palco>
+        <div class="arq__fundo" data-paralaxe-w><img decoding="async" class="foto arq__foto" src="/img/arquitetura-1440.webp" srcset="/img/arquitetura-960.webp 960w, /img/arquitetura-1440.webp 1440w" sizes="(max-width: 991px) 200vw, 100vw" width="1440" height="901" loading="lazy" data-arq-foto alt="Araucárias altas na mata nativa, com a luz entrando pela névoa"><span class="arq__veu"></span></div>
+        <div class="arq__textos cont">
+          <div class="arq__topo">
+            <h2 class="arq__titulo h1 centro" id="arq-titulo" data-arq-texto="h">Mata nativa</h2>
+          </div>
+          <div class="arq__pe grade">
+            <div class="arq__citacao">
+              <div class="arq__frase"><p class="h5" data-parte="p">Mais de 50% das áreas são mantidas preservadas. Tem sido assim já nas três gerações que cuidaram desta Fazenda.</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="arq__janelas t-claro" data-arq-janelas aria-hidden="true">
+        <div class="arq__painel arq__painel--e" data-arq-e></div>
+        <div class="arq__painel arq__painel--d" data-arq-d></div>
+      </div>
+    </div>
+  </div>
+  <div class="arq__marca arq__marca--janelas" data-fundo="claro" aria-hidden="true"></div>
+  <div class="arq__marca arq__marca--foto" data-fundo="foto" aria-hidden="true"></div>
+</section>

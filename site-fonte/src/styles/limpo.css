@@ -1,0 +1,145 @@
+/* Horizonte Largo: versão enxuta. Uma fonte só (Lora), sem caixa alta, sem letra espaçada, sem enfeite.
+   Entra por último e ajusta as peças da template. */
+.h1, .h2, .h3, .h4, .h5, .h6 { text-transform: none; font-feature-settings: normal; font-weight: 400; letter-spacing: -0.02em; }
+.h1 { font-size: calc(148 * var(--u)); line-height: 1; }
+.h2 { font-size: calc(92 * var(--u)); line-height: 1.06; }
+.h3 { font-size: calc(76 * var(--u)); line-height: 1.04; }
+.h4 { font-size: calc(48 * var(--u)); line-height: 1.12; }
+.h5 { font-size: max(20px, calc(30 * var(--u))); line-height: 1.35; letter-spacing: -0.01em; }
+.h6 { font-size: max(18px, calc(24 * var(--u))); line-height: 1.4; letter-spacing: 0; }
+.l1, .l2, .circulo .l1, .menu__item .l2 { text-transform: none; font-stretch: normal; font-weight: 500; font-size: 16px; line-height: 1.4; letter-spacing: 0; }
+.l1.leve { font-weight: 400; }
+.p1 { font-stretch: normal; font-size: 18px; line-height: 1.6; letter-spacing: 0; }
+/* as letras animadas precisam de folga para o g, o ç e o til */
+.nav-item__rotulo { padding-bottom: 2px; }
+
+/* topo: logo e três links */
+html { scrollbar-width: thin; }
+html::-webkit-scrollbar { display: block; width: 8px; }
+html::-webkit-scrollbar-thumb { background: rgb(var(--tinta-rgb) / 0.35); }
+.selo { width: calc(124 * var(--u)); min-width: 60px; top: calc(28 * var(--u)); }
+.selo__simbolo { width: 100%; }
+.menu { flex-direction: row; align-items: center; gap: 36px; top: calc(44 * var(--u)); }
+.menu__item { margin: 0; padding-block: 11px; }
+
+/* abertura e hero */
+.abertura__foto, .abertura__moldura { display: none; }
+.hero__area { height: calc(3 * var(--vh) + var(--raio-arco)); }
+.hero__marca { height: calc(2 * var(--vh)); }
+.hero__sub { margin-top: calc(20 * var(--u)); }
+.hero__frase { justify-content: center; }
+.hero__folga + .grade + .hero__folga { height: calc(16 * var(--u)); }
+.hero__aba { opacity: 0.85; }
+
+/* história */
+.arco__corpo { align-items: center; justify-content: center; gap: calc(32 * var(--u)); padding-bottom: 0; }
+.arco__simbolo { width: calc(120 * var(--u)); min-width: 72px; }
+
+/* mata */
+.arq__area { height: calc(2.4 * var(--vh)); }
+.arq__topo { padding-top: calc(72 * var(--u)); }
+.arq__titulo { line-height: 1; }
+.arq__citacao { grid-column: 3 / 9; text-align: center; }
+.arq__veu { height: 100%; background: linear-gradient(rgb(0 0 0 / 0.38), rgb(0 0 0 / 0.12) 45%, rgb(0 0 0 / 0.6)); }
+
+/* onde comprar */
+.fecho__cta { min-height: calc(1.15 * var(--vh)); }
+.fecho__meio { padding-block: calc(120 * var(--u)) calc(160 * var(--u)); }
+.fecho__botao { margin-top: calc(48 * var(--u)); }
+.fecho__veu { background: rgb(0 0 0 / 0.38); }
+.rodape { min-height: calc(0.95 * var(--vh)); }
+.modal__titulo { transform: none; margin: 0; }
+.modal__desc a, .form__ok a { text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 991px) {
+  .h1 { font-size: calc(74 * var(--u)); }
+  .h2 { font-size: calc(46 * var(--u)); }
+  .h3 { font-size: calc(54 * var(--u)); }
+  .h4 { font-size: calc(34 * var(--u)); }
+  .p1 { font-size: 17px; }
+  .menu__item { display: none; }
+  .hero__area { height: calc(2.2 * var(--vh) + var(--raio-arco)); }
+  .hero__marca { height: calc(1.2 * var(--vh)); }
+  .hero__logo .h1 { font-size: calc(76 * var(--u)); }
+  .arco__corpo { padding-block: calc(110 * var(--u)) calc(24 * var(--u)); }
+  .arq__area { height: auto; }
+  .arq__tela { height: var(--vh); }
+  .arq__citacao { grid-column: 1 / -1; }
+  .rodape__fone .h2 { font-size: calc(42 * var(--u)); }
+}
+
+/* botão principal: cheio, fácil de ver em cima da foto */
+.hero .circulo, .fecho .circulo { width: auto; min-width: 0; aspect-ratio: auto; padding: 17px 34px; border-radius: 999px; background: var(--claro); color: var(--tinta); }
+.hero .circulo .l1, .fecho .circulo .l1 { color: var(--tinta); font-size: 17px; white-space: nowrap; }
+.hero .circulo__anel, .fecho .circulo__anel, .fecho__veu--topo { display: none; }
+.hero__folga:first-child { height: calc(72 * var(--u)); }
+.arq__frase .h5 { line-height: 1.4; }
+@media (max-width: 991px) { .hero__folga:first-child { height: calc(112 * var(--u)); } }
+@media (max-width: 991px) {
+  /* no celular, logo e menu ficam no alto da página em vez de passar por cima do texto */
+  .selo, .menu { position: absolute; }
+  .selo { left: var(--m); top: calc(24 * var(--u)); bottom: auto; width: 72px; max-width: none; }
+  .selo .selo__simbolo { width: 72px; }
+  .menu { top: calc(36 * var(--u)); }
+}
+
+/* história e produtos: tudo à vista, nada troca de lugar */
+.historia, .produtos { position: relative; z-index: 1; background: var(--bg); color: var(--fg); }
+.historia { padding-block: calc(24 * var(--u)) calc(110 * var(--u)); }
+.historia__lista { display: grid; grid-template-columns: 1fr 1fr; gap: calc(40 * var(--u)); }
+.capitulo__foto { height: auto; aspect-ratio: 3 / 2; }
+.capitulo .h3 { margin-top: calc(32 * var(--u)); }
+.capitulo .p1 { margin-top: 12px; max-width: 34em; }
+.produtos { padding-block: calc(60 * var(--u)) calc(130 * var(--u)); scroll-margin-top: 40px; }
+.produtos__lista { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(40 * var(--u)); padding-inline: var(--m); margin-top: calc(56 * var(--u)); }
+.produto { display: flex; flex-direction: column; align-items: flex-start; }
+.produto__foto { height: auto; aspect-ratio: 3 / 4; }
+.produto__nome { margin-top: calc(28 * var(--u)); }
+.produto__tam { margin-top: 6px; }
+.produto .p1 { margin-block: 8px 22px; }
+.produto .pilula { margin-top: auto; }
+
+/* leitura: toda foto com texto em cima escurece por igual atrás dele */
+.hero__veu--topo { height: 90vh; background: linear-gradient(rgb(12 24 44 / 0.55), rgb(12 24 44 / 0.34) 50%, rgb(0 0 0 / 0)); }
+.arq__veu { background: linear-gradient(rgb(10 16 8 / 0.62), rgb(10 16 8 / 0.42) 45%, rgb(10 16 8 / 0.74)); }
+.fecho__veu { background: rgb(10 16 8 / 0.6); }
+.hero__sub, .arq__frase .h5, .fecho__c { font-weight: 500; }
+
+@media (min-width: 992px) {
+  .menu::before {
+    content: ''; position: fixed; inset: 0 0 auto; z-index: -1; height: 76px;
+    background: var(--claro); transform: translateY(-101%); transition: transform var(--dur-s) var(--out);
+  }
+  .rolou .menu::before { transform: none; }
+  .selo, .menu { transition: top var(--dur-s) var(--out); }
+  .selo { z-index: 1201; }
+  .rolou .selo, .rolou .menu { --fg: var(--tinta); }
+  .rolou .selo { top: 6px; width: 64px; }
+  .rolou .menu { top: 15px; }
+}
+@media (max-width: 991px) {
+  .historia { padding-block: 24px 64px; }
+  .historia__lista { grid-template-columns: 1fr; gap: 56px; }
+  .produtos { padding-block: 24px 80px; }
+  .produtos__lista {
+    grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 78vw; gap: 18px; margin-top: 32px;
+    overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--m); scrollbar-width: none;
+  }
+  .produtos__lista::-webkit-scrollbar { display: none; }
+  .produto { scroll-snap-align: start; }
+  /* primavera e inverno descem para perto do botão: no alto, caíam em cima da árvore */
+  .hero__folga + .grade + .hero__folga { flex: 1; height: auto; }
+  .hero__texto { padding-bottom: calc(120 * var(--u) + 84px + env(safe-area-inset-bottom)); }
+  .hero__veu--topo { height: 62%; }
+  .hero__veu--pe { height: 55%; background: linear-gradient(rgb(0 0 0 / 0), rgb(0 0 0 / 0.62) 55%); }
+}
+
+/* abertura: o desenho a lápis, grande, com o nome embaixo */
+.abertura__conteudo { justify-content: center; gap: calc(36 * var(--u)); padding-bottom: 12vh; }
+.abertura__topo { flex: none; padding: 0; }
+.abertura__desenho { width: min(86vw, 70vh, 760px); height: auto; overflow: visible; }
+.js .abertura__desenho { visibility: hidden; }
+.abertura__traco { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+.abertura__traco path { stroke-width: 1.6px; vector-effect: non-scaling-stroke; }
+.abertura__pe { position: absolute; inset: auto 0 0; flex: none; gap: 16px; padding-bottom: 28px; }
+.abertura__trilho { height: 6vh; }

@@ -1,0 +1,61 @@
+<!-- Hero: o nome no céu da foto. A foto é mais alta que a tela: rolando, o texto sobe mais rápido que ela, a foto
+     mostra o pomar e então cresce enquanto o semicírculo sobe por cima (motion/hero.js).
+     As abas trocam a foto do dia pela da noite; os pinos abrem um cartão que segue o cursor. -->
+<section class="hero t-foto" id="topo" aria-labelledby="hero-titulo">
+  <div class="hero__marca" data-fundo="foto"></div>
+  <div class="hero__area" data-hero>
+    <div class="hero__palco">
+      <div class="hero__texto cont" data-hero-texto>
+        <div class="hero__folga"></div>
+        <div class="grade">
+          <div class="hero__logo">
+            <h1 class="h1 centro" id="hero-titulo" data-revela="h">Horizonte<br>Largo</h1>
+            <p class="hero__sub h6" data-revela="p">Uma história de amor à terra</p>
+          </div>
+        </div>
+        <div class="hero__folga"></div>
+        <div class="grade">
+          <div class="hero__frase h5">
+            <div class="hero__abas" data-revela="ctn" role="tablist" aria-label="Ver o pomar Primavera ou no inverno">
+              <button class="hero__aba nav-item is-ativa" type="button" role="tab" aria-selected="true" data-aba="dia" data-nav-item>
+                <span class="nav-item__rotulo"><span class="nav-item__txt l2">Primavera</span><span class="nav-item__txt nav-item__txt--2 l2" aria-hidden="true">Primavera</span></span>
+              </button>
+              <span class="hero__divisor is-dia" data-divisor></span>
+              <button class="hero__aba nav-item" type="button" role="tab" aria-selected="false" data-aba="noite" data-nav-item>
+                <span class="nav-item__rotulo"><span class="nav-item__txt l2">Inverno</span><span class="nav-item__txt nav-item__txt--2 l2" aria-hidden="true">Inverno</span></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__fundo" data-hero-fundo>
+        <div class="hero__imagem" data-hero-imagem>
+          <img decoding="async" class="hero__foto" src="/img/hero-dia-1440.webp" srcset="/img/hero-dia-960.webp 960w, /img/hero-dia-1440.webp 1440w" sizes="(max-width: 991px) 240vw, 100vw" width="1440" height="1296" fetchpriority="high"
+            alt="O pomar de nogueiras-pecã Primavera, com o capim alto e as araucárias ao fundo">
+          <img class="hero__foto hero__foto--noite" src="/img/hero-noite-1440.webp" srcset="/img/hero-noite-960.webp 960w, /img/hero-noite-1440.webp 1440w" sizes="(max-width: 991px) 240vw, 100vw" width="1440" height="1296" decoding="async" data-foto-noite
+            alt="O pomar no inverno, com as nogueiras sem folhas e as araucárias no horizonte">
+          <span class="hero__veu hero__veu--topo"></span>
+          <span class="hero__veu hero__veu--pe"></span>
+        </div>
+        <div class="hero__pe">
+          <div class="hero__botao" data-revela="ctn">
+            <div class="circulo" data-circulo data-magnetico>
+              <span class="circulo__rotulo" data-magnetico-dentro>
+                <span class="nav-item" data-nav-item>
+                  <span class="nav-item__rotulo"><span class="nav-item__txt l1">Ver os produtos</span><span class="nav-item__txt nav-item__txt--2 l1" aria-hidden="true">Ver os produtos</span></span>
+                </span>
+              </span>
+              <svg class="circulo__anel" viewBox="0 0 208 208" aria-hidden="true">
+                <circle class="base" cx="104" cy="104" r="103.5"/>
+                <circle data-arco cx="104" cy="104" r="103.5" transform="rotate(-120 104 104)"/>
+                <circle data-arco cx="104" cy="104" r="103.5" transform="rotate(60 104 104)"/>
+              </svg>
+              <a class="circulo__link" href="#produtos" aria-label="Ver os produtos"></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

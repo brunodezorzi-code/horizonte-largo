@@ -1,0 +1,11 @@
+Website hero image, aspect ratio 10:9 (slightly wider than tall), for example 1440x1296 pixels.
+
+Photorealistic architectural visualization render for the website of a high-end residential launch on the Brazilian coast, in the style of a premium real estate brochure (V-Ray / Corona quality).
+
+SUBJECT: eye-level view standing at the near end of a long rectangular pool that runs straight away from the camera, through the middle of a boutique condominium of low-rise contemporary residences. On the left, a two-storey white volume with a deep terrace and a slatted cumaru wood pergola covered with green climbing plants; on the right, a long row of stacked residences with limestone cladding, glass sliding doors and planters overflowing with plants and a few red-orange bougainvillea flowers. Tall coconut palms frame the left and right edges of the image, banana leaves and heliconias in the garden beds, a white plumeria tree near the pool. Travertine pool deck; in the bottom foreground, two low wooden sun loungers with off-white cushions and a small side table with a ceramic bowl. Small in the scene, a woman in a white linen dress walking along the deck on the right and a child sitting on the pool edge with feet in the water.
+
+LIGHT AND SKY: clear midday sun from the upper left, crisp shadows, saturated deep blue sky with a natural gradient (darker cobalt at the very top, lighter near the buildings), completely clear, no clouds, no sun disk.
+
+COMPOSITION: the top 45% of the frame is only empty blue sky (a big title will sit there), the palm crowns entering from the left and right edges; the buildings occupy the middle band; the pool and deck occupy the bottom third, with the pool's vanishing point in the center. Slightly wide lens, camera height 1.6 m, verticals straight.
+
+No text, no letters, no numbers, no logos, no signage, no watermark.

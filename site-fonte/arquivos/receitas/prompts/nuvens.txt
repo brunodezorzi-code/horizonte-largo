@@ -1,0 +1,5 @@
+Website image, aspect ratio 3:1 (very wide landscape), for example 1536x512 pixels.
+
+Realistic photograph. SUBJECT: a band of soft white cumulus clouds, photographed realistic clouds with bright sunlit tops and gentle grey shading underneath, isolated on a PURE BLACK background (#000000): the black must be perfectly flat and uniform everywhere around the clouds, no sky, no gradient, no horizon. The clouds fill the frame from left edge to right edge as an irregular horizontal band, thicker in the middle. This is a matte for compositing; nothing else in the frame.
+
+No text, no letters, no logos, no watermark.
