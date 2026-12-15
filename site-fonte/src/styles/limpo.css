@@ -14,7 +14,7 @@
 .nav-item__rotulo { padding-bottom: 2px; }
 
 /* topo: logo e três links */
-html { scrollbar-width: thin; }
+html { scrollbar-width: thin; scrollbar-gutter: stable; } /* lugar da barra sempre guardado: ela surgia no fim da abertura e a página tremia */
 html::-webkit-scrollbar { display: block; width: 8px; }
 html::-webkit-scrollbar-thumb { background: rgb(var(--tinta-rgb) / 0.35); }
 .selo { width: calc(124 * var(--u)); min-width: 60px; top: calc(28 * var(--u)); }
@@ -104,8 +104,9 @@ html::-webkit-scrollbar-thumb { background: rgb(var(--tinta-rgb) / 0.35); }
 
 /* leitura: toda foto com texto em cima escurece por igual atrás dele */
 .hero__veu--topo { height: 90vh; background: linear-gradient(rgb(12 24 44 / 0.55), rgb(12 24 44 / 0.34) 50%, rgb(0 0 0 / 0)); }
-.arq__veu { background: linear-gradient(rgb(10 16 8 / 0.62), rgb(10 16 8 / 0.42) 45%, rgb(10 16 8 / 0.74)); }
+.arq__veu { background: linear-gradient(rgb(10 16 8 / 0.4), rgb(10 16 8 / 0.14) 45%, rgb(10 16 8 / 0.66)); }
 .fecho__veu { background: rgb(10 16 8 / 0.6); }
+@media (max-width: 991px) { .arq__veu { background: linear-gradient(rgb(10 16 8 / 0.62), rgb(10 16 8 / 0.42) 45%, rgb(10 16 8 / 0.74)); } }
 .hero__sub, .arq__frase .h5, .fecho__c { font-weight: 500; }
 
 @media (min-width: 992px) {

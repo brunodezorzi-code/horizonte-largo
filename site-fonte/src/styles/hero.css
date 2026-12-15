@@ -32,8 +32,8 @@
 .hero__divisor.is-noite { background-position: 0% 0%; }
 
 .hero__fundo { position: absolute; inset: 0 0 auto; z-index: 0; will-change: transform; }
-.hero__imagem { position: relative; will-change: transform; }
-.hero__foto { width: 100%; height: auto; }
+.hero__imagem { position: relative; } /* sem will-change: com ele, a tela congelava 0,1 s quando as letras entravam */
+.hero__foto { width: 100%; height: auto; min-height: var(--vh); object-fit: cover; } /* janela quase quadrada: a foto ainda cobre a tela */
 .hero__foto--noite { position: absolute; inset: 0; opacity: 0; visibility: hidden; }
 .hero__veu { position: absolute; left: 0; right: 0; pointer-events: none; z-index: 1; }
 .hero__veu--topo { top: 0; height: var(--vh); background: linear-gradient(rgb(0 0 0 / 0.3), rgb(0 0 0 / 0)); }
@@ -87,7 +87,7 @@
   .hero__marca { height: calc(2 * var(--vh)); }
   .hero__fundo { height: var(--vh); }
   .hero__imagem { height: 100%; }
-  .hero__foto { height: 100%; object-fit: cover; object-position: 50% 40%; }
+  .hero__foto { height: 100%; object-fit: cover; object-position: 88% 50%; }
   .pinos { display: none; }
   .hero__veu--topo { height: 60%; }
   .hero__veu--pe { height: 45%; }
