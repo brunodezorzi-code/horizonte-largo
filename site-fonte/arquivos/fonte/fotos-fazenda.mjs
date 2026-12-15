@@ -14,7 +14,7 @@ const FOTOS = {
   cta: ['ano-verao', 16 / 9, GRANDE, 0.5, 0.5],
   'razoes-1': ['leite-vacas', 3 / 2, [600, 1500], 0.4, 0.5],
   'razoes-2': ['historia-mudas', 3 / 2, [600, 1500], 0.5, 0.45],
-  'tipo-1': ['pacote-aberto', 3 / 4, [600, 1000], 0.5, 0.52],
+  tigela: ['produto-noz-peca', 3 / 4, [600, 1000], 0.5, 0.5],
   embalagens: ['embalagens', 3 / 2, [800, 1536], 0.5, 0.5],
   'tipo-2': ['produto-queijo', 3 / 4, [600, 800], 0.5, 0.5],
   'tipo-3': ['produto-leite', 3 / 4, [600, 800], 0.5, 0.5],
