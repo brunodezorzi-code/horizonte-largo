@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# projeto do site público
+site-fonte/node_modules/
+site-fonte/dist/

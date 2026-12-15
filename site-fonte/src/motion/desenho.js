@@ -1,7 +1,8 @@
 // A árvore e a vaca do logo riscadas a lápis, uma vez. Cada contorno vira um traço que se desenha (o chão e o tronco
-// primeiro, a copa subindo, a vaca por último); depois o preenchimento entra e o risco some.
+// primeiro, a copa subindo; depois o contorno da vaca e só então os detalhes dela); depois o preenchimento entra e o risco some.
 const NS = 'http://www.w3.org/2000/svg';
-const VACA = 1700; // no desenho do logo, tudo à direita disso é a vaca e o chão dela
+// no desenho do logo: à direita de 1700 é vaca; o focinho e os olhos ficam entre 1540 e 1700, abaixo da copa
+const ehVaca = (b) => b.x + b.width / 2 > 1700 || (b.x > 1540 && b.y > 1200);
 const DESENHA = 1500; // ms até o último traço começar
 
 export function desenha(svg) {
@@ -23,8 +24,8 @@ export function desenha(svg) {
   [...traco.children].forEach((q) => {
     const len = q.getTotalLength();
     const b = q.getBBox();
-    const cx = b.x + b.width / 2;
-    const ordem = cx > VACA ? 0.62 + (0.38 * (cx - VACA)) / 950 : (0.6 * Math.max(0, 1720 - b.y - b.height)) / 1680;
+    let ordem = (0.6 * Math.max(0, 1720 - b.y - b.height)) / 1680;
+    if (ehVaca(b)) ordem = b.width > 500 ? 0.62 : 1.1 + (0.2 * (b.x - 1540)) / 1000;
     const delay = 150 + ordem * DESENHA;
     const duration = Math.min(1000, 380 + len / 9);
     q.style.strokeDasharray = len;
