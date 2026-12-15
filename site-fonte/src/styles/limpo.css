@@ -69,9 +69,9 @@ html::-webkit-scrollbar-thumb { background: rgb(var(--tinta-rgb) / 0.35); }
 }
 
 /* botão principal: cheio, fácil de ver em cima da foto */
-.hero .circulo, .fecho .circulo { width: auto; min-width: 0; aspect-ratio: auto; padding: 17px 34px; border-radius: 999px; background: var(--claro); color: var(--tinta); }
-.hero .circulo .l1, .fecho .circulo .l1 { color: var(--tinta); font-size: 17px; white-space: nowrap; }
-.hero .circulo__anel, .fecho .circulo__anel, .fecho__veu--topo { display: none; }
+.fecho .circulo { width: auto; min-width: 0; aspect-ratio: auto; padding: 17px 34px; border-radius: 999px; background: var(--claro); color: var(--tinta); }
+.fecho .circulo .l1 { color: var(--tinta); font-size: 17px; white-space: nowrap; }
+.fecho .circulo__anel, .fecho__veu--topo { display: none; }
 .hero__folga:first-child { height: calc(124 * var(--u)); } /* o nome fica abaixo do menu, que tem quatro itens */
 .arq__frase .h5 { line-height: 1.4; }
 @media (max-width: 991px) { .hero__folga:first-child { height: calc(112 * var(--u)); } }
@@ -131,9 +131,9 @@ html::-webkit-scrollbar-thumb { background: rgb(var(--tinta-rgb) / 0.35); }
   }
   .produtos__lista::-webkit-scrollbar { display: none; }
   .produto { scroll-snap-align: start; }
-  /* primavera e inverno descem para perto do botão: no alto, caíam em cima da árvore */
+  /* primavera e inverno descem para o pé da tela: no alto, caíam em cima da árvore */
   .hero__folga + .grade + .hero__folga { flex: 1; height: auto; }
-  .hero__texto { padding-bottom: calc(120 * var(--u) + 84px + env(safe-area-inset-bottom)); }
+  .hero__texto { padding-bottom: calc(56px + env(safe-area-inset-bottom)); }
   .hero__veu--topo { height: 62%; }
   .hero__veu--pe { height: 55%; background: linear-gradient(rgb(0 0 0 / 0), rgb(0 0 0 / 0.62) 55%); }
 }

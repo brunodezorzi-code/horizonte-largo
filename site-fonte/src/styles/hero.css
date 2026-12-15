@@ -79,8 +79,6 @@
 :where(html:not(.is-scrolling):not(.toque)) .pino__botao:hover .pino__mais, .pino__botao:focus-visible .pino__mais, .pino__botao.is-aberto .pino__mais { scale: 1; rotate: 225deg; }
 .pino__botao:active .pino__miolo { transform: scale(0.9); }
 
-.hero__pe { position: absolute; left: 0; right: 0; bottom: 0; z-index: 4; display: flex; justify-content: center; padding-bottom: calc(80 * var(--u)); pointer-events: none; }
-.hero__botao { pointer-events: auto; }
 
 @media (max-width: 991px) {
   .hero__area { height: calc(3 * var(--vh) + var(--raio-arco)); }
@@ -91,7 +89,6 @@
   .pinos { display: none; }
   .hero__veu--topo { height: 60%; }
   .hero__veu--pe { height: 45%; }
-  .hero__pe { padding-bottom: calc(120 * var(--u) + env(safe-area-inset-bottom)); }
   .hero__logo .h1 { font-size: calc(78 * var(--u)); }
   .hero__folga:first-child { height: calc(120 * var(--u)); }
   .hero__logo, .hero__frase { grid-column: 1 / -1; }

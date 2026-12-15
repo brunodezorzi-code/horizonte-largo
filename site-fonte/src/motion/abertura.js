@@ -7,7 +7,7 @@
 //   1) o sol nasce: o furo redondo sobe do pé da tela até o topo dele ficar a 14% da altura, crescendo de 2/3 até o
 //      tamanho cheio (1,55 s, s-io);
 //   2) o mergulho: a 88% da subida, o círculo dispara para cima e cresce até cobrir a tela (2,5 s, s-mergulho, que
-//      espera e depois corre); ao mesmo tempo a foto do hero desinfla de 0,78 para 1 pelo topo.
+//      espera e depois corre); ao mesmo tempo a foto do hero vai da escala inicial para 1 pelo topo.
 // Na volta (sessão já visitada), os arquivos estão no cache: só os dois tempos, depois de no máximo 1,5 s de espera.
 // Se a rede travar, a abertura segue depois de 15 s e o resto continua baixando por trás.
 import { gsap, DUR, REDUZIDO, desktop } from './ease.js';
@@ -44,7 +44,9 @@ export function abertura({ carga, aoMergulhar, aoTerminar } = {}) {
   const D1 = Math.min(d ? 0.4 * W : 0.78 * W, 0.7 * H); // diâmetro no fim da subida
   const R2 = (1.08 * ((W / 2) ** 2 + 4 * H * H)) / (4 * H); // raio que cobre a tela com o topo a -1 tela
   const c = { topo: 1.05 * H, r: D1 / 3 }; // nasce com 2/3 do diâmetro, logo abaixo do pé da tela
-  const escala = d ? 0.78 : 1.12;
+  // no computador, pequena para caber mais paisagem no círculo, mas nunca mais baixa que a tela: o círculo subia vazio
+  // e sobrava uma faixa verde no pé
+  const escala = d ? Math.max(0.78, H / (heroImagem?.offsetHeight || H)) : 1.12;
 
   const aplica = () => {
     const cy = c.topo + c.r;
@@ -89,7 +91,7 @@ export function abertura({ carga, aoMergulhar, aoTerminar } = {}) {
     .to(c, { topo: 0.14 * H, r: D1 / 2, duration: 1.55, ease: 's-io', onUpdate: aplica })
     .to(c, { topo: -H, r: R2, duration: 2.5, ease: 's-mergulho', onUpdate: aplica }, '<88%')
     .add(() => {
-      if (heroImagem) gsap.fromTo(heroImagem, { scale: escala }, { scale: 1, duration: 1.55, ease: 's-io' });
+      if (heroImagem) gsap.fromTo(heroImagem, { scale: escala }, { scale: 1, duration: DUR.m, ease: 's-io' }); // pronta antes de o círculo chegar às laterais
       aoMergulhar?.();
     }, '<')
     .add(termina);
