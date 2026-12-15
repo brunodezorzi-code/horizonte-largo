@@ -98,6 +98,9 @@ html::-webkit-scrollbar-thumb { background: rgb(var(--tinta-rgb) / 0.35); }
 .produto__tam { margin-top: 6px; }
 .produto .p1 { margin-block: 8px 22px; }
 .produto .pilula { margin-top: auto; }
+.produtos__embalagens { margin-top: calc(90 * var(--u)); }
+.produtos__embalagens .foto { display: block; height: auto; aspect-ratio: 3 / 2; max-width: calc(1.26 * var(--vh)); margin-inline: auto; } /* cabe inteira na tela */
+@media (max-width: 991px) { .produtos__embalagens .foto { max-width: none; } }
 
 /* leitura: toda foto com texto em cima escurece por igual atrás dele */
 .hero__veu--topo { height: 90vh; background: linear-gradient(rgb(12 24 44 / 0.55), rgb(12 24 44 / 0.34) 50%, rgb(0 0 0 / 0)); }
