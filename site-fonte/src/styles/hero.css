@@ -83,7 +83,9 @@
 @media (max-width: 991px) {
   .hero__area { height: calc(3 * var(--vh) + var(--raio-arco)); }
   .hero__marca { height: calc(2 * var(--vh)); }
-  .hero__fundo { height: var(--vh); }
+  /* a foto vai até onde a tela chega com a barra do navegador escondida; o texto fica na altura menor */
+  .hero__palco, .hero__fundo { height: max(var(--vh), 100lvh); }
+  .hero__texto { height: var(--vh); }
   .hero__imagem { height: 100%; }
   .hero__foto { height: 100%; object-fit: cover; object-position: 88% 50%; }
   .pinos { display: none; }

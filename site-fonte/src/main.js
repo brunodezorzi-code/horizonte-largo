@@ -23,12 +23,14 @@ const topo = () => html.classList.toggle('rolou', scrollY > innerHeight * 0.5);
 addEventListener('scroll', topo, { passive: true });
 topo();
 
-// --vh: a altura da janela em px, fixa enquanto a barra do navegador do celular sobe e desce
+// --vh: a altura da janela em px. No toque, fixa enquanto a barra do navegador sobe e desce; no computador, acompanha
+// qualquer mudança (a barra de favoritos sumia e sobrava uma faixa verde embaixo da foto)
+const toque = matchMedia('(hover: none)').matches;
 let altura = 0;
 let largura = 0;
 const medeTela = () => {
   const mudouLargura = innerWidth !== largura;
-  if (!mudouLargura && Math.abs(innerHeight - altura) < 120 && altura) return;
+  if (toque && !mudouLargura && Math.abs(innerHeight - altura) < 120 && altura) return;
   altura = innerHeight;
   largura = innerWidth;
   html.style.setProperty('--vh', `${altura}px`);

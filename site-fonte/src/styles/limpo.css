@@ -85,6 +85,7 @@ html::-webkit-scrollbar-thumb { background: rgb(var(--tinta-rgb) / 0.35); }
 
 /* história e produtos: tudo à vista, nada troca de lugar */
 .historia, .produtos { position: relative; z-index: 1; background: var(--bg); color: var(--fg); }
+.historia, .produtos { margin-top: -1px; } /* passa por cima da emenda: no celular abria uma fresta que mostrava a foto de trás */
 .historia { padding-block: calc(24 * var(--u)) calc(110 * var(--u)); }
 .historia__lista { display: grid; grid-template-columns: 1fr 1fr; gap: calc(40 * var(--u)); }
 .capitulo__foto { height: auto; aspect-ratio: 3 / 2; }
